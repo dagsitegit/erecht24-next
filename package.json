@@ -59,7 +59,7 @@
   "devDependencies": {
     "@types/node": "^22",
     "@types/react": "^19",
-    "next": "^15.5.28",
+    "next": "^15.5.29",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
     "tsup": "^8",
